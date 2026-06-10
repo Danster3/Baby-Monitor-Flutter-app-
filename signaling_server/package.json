@@ -1,0 +1,12 @@
+{
+  "name": "baby-monitor-signaling",
+  "version": "1.0.0",
+  "description": "WebRTC Signaling Server for Baby Monitor App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
